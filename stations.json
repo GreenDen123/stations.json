@@ -16,6 +16,14 @@
     "country": "country_russia"
   },
   {
+    "id": "ru131",
+    "name": "Disco Magic",
+    "streamUrl": "https://radio.discomagic.ru/all",
+    "imageUrl": "https://discomagic.ru/apple-touch-icon.png",
+    "genre": "genre_pop",
+    "country": "country_russia"
+  },
+  {
     "id": "ind101",
     "name": "Vividh Bharti (विविध भारती)",
     "streamUrl": "https://air.pc.cdn.bitgravity.com/air/live/pbaudio001/playlist.m3u8",
@@ -1130,7 +1138,7 @@
   {
     "id": "b10",
     "name": "Радио Гомель FM",
-    "streamUrl": "https://stream2.datacenter.by/gomelfm",
+    "streamUrl": "https://media2.datacenter.by/stream/tvrgomel/gomelfm",
     "imageUrl": "https://topradio.me/assets/image/radio/180/gomel-fm-bel.png",
     "genre": "genre_pop",
     "country": "country_belarus"
@@ -1146,7 +1154,7 @@
   {
     "id": "b12",
     "name": "Гомель Plus",
-    "streamUrl": "https://stream2.datacenter.by/gomelplus",
+    "streamUrl": "https://media2.datacenter.by/stream/tvrgomel/gomelplus",
     "imageUrl": "https://topradio.me/assets/image/radio/180/gomel-plus-bel.png",
     "genre": "genre_pop",
     "country": "country_belarus"
@@ -1242,7 +1250,7 @@
   {
     "id": "b25",
     "name": "Energy",
-    "streamUrl": "https://media2.datacenter.by/stream/energyfm/energy",
+    "streamUrl": "https://cast.radiomir.by/hls/energyfm/aac_hifi.m3u8",
     "imageUrl": "https://topradio.me/assets/image/radio/180/radio-energy-by.jpg",
     "genre": "genre_info",
     "country": "country_belarus"
@@ -5072,14 +5080,6 @@
     "country": "country_germany"
   },
   {
-    "id": "ger33",
-    "name": "BR Schlager",
-    "streamUrl": "https://dispatcher.rndfnk.com/br/brschlager/live/mp3/mid",
-    "imageUrl": "https://static.mytuner.mobi/media/radios-150px/831/br-schlager.263e9c31.png",
-    "genre": "genre_retro",
-    "country": "country_germany"
-  },
-  {
     "id": "ger34",
     "name": "BR Heimat",
     "streamUrl": "https://dispatcher.rndfnk.com/br/brheimat/live/mp3/mid",
@@ -5386,7 +5386,7 @@
   {
     "id": "ger74",
     "name": "HAMBURG ZWEI",
-    "streamUrl": "https://frontend.streamonkey.net/hh2-950",
+    "streamUrl": "https://rhh.streamabc.net/rhh-hh2ollies80er-mp3-128-2207835?aggregator=radiode&aw_0_1st.playerid=radiode&listenerid=22742ce6b3231ca0a5f10827190373ce",
     "imageUrl": "https://raw.githubusercontent.com/GreenDen123/stations.json/refs/heads/main/images-europe/germany-hh/HAMBURG%20ZWEI.png",
     "genre": "genre_pop",
     "country": "country_germany"
@@ -5616,14 +5616,6 @@
     "country": "country_germany"
   },
   {
-    "id": "ger104",
-    "name": "MDR Klassik",
-    "streamUrl": "http://mdr-284350-0.cast.mdr.de/mdr/284350/0/mp3/high/stream.mp3",
-    "imageUrl": "https://static.mytuner.mobi/media/radios-150px/192/mdr-klassik.d2aed1e4.jpg",
-    "genre": "genre_clasic",
-    "country": "country_germany"
-  },
-  {
     "id": "ger105",
     "name": "MDR Kultur",
     "streamUrl": "http://mdr-284310-0.cast.mdr.de/mdr/284310/0/mp3/high/stream.mp3",
@@ -5722,7 +5714,7 @@
   {
     "id": "ger117",
     "name": "95.5 Charivari",
-    "streamUrl": "https://rs5.stream24.net/stream",
+    "streamUrl": "https://edge12.stream.charivari.de/955charivari-webradio?aggregator=Webseite_eigener-Player",
     "imageUrl": "https://static.mytuner.mobi/media/radios-150px/887/955-charivari-fm.f46e021d.png",
     "genre": "genre_pop",
     "country": "country_germany"
@@ -9448,14 +9440,6 @@
     "country": "country_greece"
   },
   {
-    "id": "gre36",
-    "name": "Αρτ FM 102.7",
-    "streamUrl": "https://radio.webmonster.gr:8030/artfm906hi",
-    "imageUrl": "https://static.mytuner.mobi/media/radios-150px/5jmagvtxdgqz.png",
-    "genre": "genre_pop",
-    "country": "country_greece"
-  },
-  {
     "id": "gre37",
     "name": "Happy 104",
     "streamUrl": "https://ath10400fm-radioplayer.live24.gr/ath10400fm",
@@ -9976,14 +9960,6 @@
     "country": "country_greece"
   },
   {
-    "id": "gre114",
-    "name": "Love Radio 91.7",
-    "streamUrl": "https://i5.streams.ovh:14036/live",
-    "imageUrl": "https://resources.live24.gr/resources/images/stations/332958c8-1792-4502-9a83-19c7cf66d617.png",
-    "genre": "genre_pop",
-    "country": "country_greece"
-  },
-  {
     "id": "gre115",
     "name": "Cosmos 93.2",
     "streamUrl": "https://neos.win:59320/stream",
@@ -10226,7 +10202,7 @@
   {
     "id": "gre146",
     "name": "TOP FM 102.4",
-    "streamUrl": "https://eco.onestreaming.com/proxy/topfm/stream",
+    "streamUrl": "https://mcr.streams.gr/listen/topfm1024",
     "imageUrl": "https://resources.live24.gr/resources/images/stations/f1b75bd2-1bfd-4358-a26e-cb84876e61b9.jpg",
     "genre": "genre_pop",
     "country": "country_greece"
@@ -10682,7 +10658,7 @@
   {
     "id": "cze19",
     "name": "Český Impuls",
-    "streamUrl": "https://icecast6.play.cz/cesky-impuls.mp3",
+    "streamUrl": "https://stream.sepia.sk:8000/ceskyimpuls128.mp3",
     "imageUrl": "https://static.mytuner.mobi/media/radios-150px/014/cesky-impuls.b61b6ac6.jpg",
     "genre": "genre_pop",
     "country": "country_czech"
@@ -10770,7 +10746,7 @@
   {
     "id": "cze31",
     "name": "Rádio Impuls",
-    "streamUrl": "http://icecast1.play.cz:80/impuls128.mp3",
+    "streamUrl": "https://stream.sepia.sk:8000/impuls128.mp3",
     "imageUrl": "https://static.mytuner.mobi/media/radios-150px/176/radio-impuls.f863f452.jpg",
     "genre": "genre_pop",
     "country": "country_czech"
@@ -10810,7 +10786,7 @@
   {
     "id": "cze37",
     "name": "RockZone",
-    "streamUrl": "https://icecast5.play.cz/rockzone128.mp3",
+    "streamUrl": "https://stream.sepia.sk:8000/rockzone128.mp3",
     "imageUrl": "https://static.mytuner.mobi/media/radios-150px/zJnxZgEgxX.png",
     "genre": "genre_rock",
     "country": "country_czech"
@@ -11386,7 +11362,7 @@
   {
     "id": "fin17",
     "name": "POPfm",
-    "streamUrl": "https://stream.madmenmedia.se/popfm",
+    "streamUrl": "https://n07-eu2.rcs.revma.com/hr92cvyzz2nwv?rj-ttl=5&rj-tok=AAABojCu5zIA9zAoMlExuWMBsw",
     "imageUrl": "https://static.mytuner.mobi/media/radios-150px/480/popfm-finland.52678f79.png",
     "genre": "genre_pop",
     "country": "country_finland"
@@ -12442,7 +12418,7 @@
   {
     "id": "est18",
     "name": "Sky Plus DNB",
-    "streamUrl": "https://edge01.cdn.bitflip.ee:8888/NRJdnb?_i=8018a2b1",
+    "streamUrl": "https://edge41.cdn.bitflip.ee:8888/NRJdnb?_i=5ef347fc",
     "imageUrl": "https://cdn.onlineradiobox.com/img/l/8/86578.v7.png",
     "genre": "genre_electronic",
     "country": "country_estonia"
@@ -12450,7 +12426,7 @@
   {
     "id": "est19",
     "name": "Retro FM Love",
-    "streamUrl": "https://edge01.cdn.bitflip.ee:8888/RetroJ6ulud?_i=8018a2b1",
+    "streamUrl": "https://edge42.cdn.bitflip.ee:8888/RetroJ6ulud?_i=5ef347fc",
     "imageUrl": "https://cdn.onlineradiobox.com/img/l/8/136868.v1.png",
     "genre": "genre_relax",
     "country": "country_estonia"
@@ -12458,7 +12434,7 @@
   {
     "id": "est20",
     "name": "Retro FM Eestikas",
-    "streamUrl": "https://edge01.cdn.bitflip.ee:8888/retro2.mp3?_i=8018a2b1",
+    "streamUrl": "https://edge41.cdn.bitflip.ee:8888/retro2.mp3?_i=5ef347fc",
     "imageUrl": "https://cdn.onlineradiobox.com/img/l/8/136868.v1.png",
     "genre": "genre_retro",
     "country": "country_estonia"
@@ -12482,7 +12458,7 @@
   {
     "id": "est24",
     "name": "Raadio Relax International",
-    "streamUrl": "https://edge01.cdn.bitflip.ee:8888/international?_i=8018a2b1",
+    "streamUrl": "https://edge43.cdn.bitflip.ee:8888/international?_i=5ef347fc",
     "imageUrl": "https://cdn.onlineradiobox.com/img/l/8/83058.v11.png",
     "genre": "genre_relax",
     "country": "country_estonia"
@@ -12490,7 +12466,7 @@
   {
     "id": "est25",
     "name": "Sooviraadio",
-    "streamUrl": "http://media.uunox.net:8888/;",
+    "streamUrl": "https://media.uunox.net:8888/;",
     "imageUrl": "https://cdn.onlineradiobox.com/img/l/1/73251.v5.png",
     "genre": "genre_pop",
     "country": "country_estonia"
@@ -12548,22 +12524,6 @@
     "name": "Kiss FM Estonia",
     "streamUrl": "https://edge02.cdn.bitflip.ee:8888/KISS",
     "imageUrl": "https://cdn.onlineradiobox.com/img/l/3/131683.v3.png",
-    "genre": "genre_hits",
-    "country": "country_estonia"
-  },
-  {
-    "id": "est61",
-    "name": "KISS FM Eurovision",
-    "streamUrl": "https://edge01.cdn.bitflip.ee:8888/KissEurovisioon?_i=5ef345ff",
-    "imageUrl": "https://cdn.onlineradiobox.com/img/l/0/136870.v4.png",
-    "genre": "genre_hits",
-    "country": "country_estonia"
-  },
-  {
-    "id": "est62",
-    "name": "KISS FM Pride",
-    "streamUrl": "https://edge04.cdn.bitflip.ee:8888/KissPride?_i=5ef345ff",
-    "imageUrl": "https://cdn.onlineradiobox.com/img/l/0/136870.v4.png",
     "genre": "genre_hits",
     "country": "country_estonia"
   },
@@ -25538,7 +25498,7 @@
   {
     "id": "gh10",
     "name": "Kasapa FM",
-    "streamUrl": "https://stream.zeno.fm/3eh6htuyk8quv",
+    "streamUrl": "https://atunwadigital.streamguys1.com/kasapafm",
     "imageUrl": "https://static.mytuner.mobi/media/tvos_radios/626/kasapa-fm.dc5759c8.png",
     "genre": "genre_news",
     "country": "country_ghana"
@@ -28160,14 +28120,6 @@
     "country": "country_ethiopia"
   },
   {
-    "id": "et22",
-    "name": "J FM 106.7",
-    "streamUrl": "https://stream.zeno.fm/w8knfk1w7bhvv",
-    "imageUrl": "https://zeno.fm/_ipx/_/https://images.zeno.fm/69JpDxNN9sWSHuYIIz3tjtmKhuNeiUV4Inut_A-8sOM/rs:fill:288:288/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvYWd4emZucGxibTh0YzNSaGRITnlNZ3NTQ2tGMWRHaERiR2xsYm5RWWdJQ0FvS3lPbWdrTUN4SU9VM1JoZEdsdmJsQnliMlpwYkdVWWdJRHdsNVBnOEFvTW9nRUVlbVZ1YncvaW1hZ2UvP3U9MTcwODQxOTk1MTAwMA.webp",
-    "genre": "genre_pop",
-    "country": "country_ethiopia"
-  },
-  {
     "id": "et28",
     "name": "Radio 251 Ethiopia",
     "streamUrl": "https://stream-178.zeno.fm/lbiglqs5tdrvv",
@@ -29608,14 +29560,6 @@
     "country": "country_bosnia"
   },
   {
-    "id": "ba51",
-    "name": "Radio Bihać Folk",
-    "streamUrl": "https://radiobihacfolk.radioca.st/;",
-    "imageUrl": "https://cdn.onlineradiobox.com/img/l/5/72995.v6.png",
-    "genre": "genre_folk",
-    "country": "country_bosnia"
-  },
-  {
     "id": "ba52",
     "name": "Radio Velika Kladuša",
     "streamUrl": "https://rvk2021.radioca.st/stream",
@@ -30002,7 +29946,7 @@
   {
     "id": "ba120",
     "name": "Danger Zone BL",
-    "streamUrl": "http://stream.dangerzonebl.com:8000/stream",
+    "streamUrl": "https://thestream.dangerzonebl.com/stream",
     "imageUrl": "https://d371i8ihhgym7w.cloudfront.net/24476181.jpg",
     "genre": "genre_rock",
     "country": "country_bosnia"
@@ -31258,7 +31202,7 @@
   {
     "id": "co18",
     "name": "Candela Cali 102.5 FM",
-    "streamUrl": "https://14073.live.streamtheworld.com/CANDELA_CALIAAC",
+    "streamUrl": "https://24383.live.streamtheworld.com/CANDELA_CALIAAC.aac",
     "imageUrl": "https://static.mytuner.mobi/media/radios-150px/696/energia-1025-fm.14d5befc.jpg",
     "genre": "genre_pop",
     "country": "country_colombia"
@@ -31314,7 +31258,7 @@
   {
     "id": "co28",
     "name": "Bésame 99.4 FM Bogotá",
-    "streamUrl": "https://14553.live.streamtheworld.com/XHPSFMAAC.aac",
+    "streamUrl": "https://24273.live.streamtheworld.com/BESAME_MEDELLINAAC_SC?csegid=2000&dist=besameco-web-tod-player&pname=TDSdk",
     "imageUrl": "https://static.mytuner.mobi/media/radios-150px/150/besame-fm-bogota.ef4221dc.jpg",
     "genre": "genre_relax",
     "country": "country_colombia"
@@ -31402,7 +31346,7 @@
   {
     "id": "co40",
     "name": "Radio Tiempo Barranquilla 96.1 FM",
-    "streamUrl": "https://19473.live.streamtheworld.com/RT_BARRANQUILLAAAC.aac",
+    "streamUrl": "https://17563.live.streamtheworld.com/RT_BARRANQUILLAAAC_SC",
     "imageUrl": "https://static.mytuner.mobi/media/radios-150px/567/radio-tiempo-barranquilla.ef676879.jpg",
     "genre": "genre_pop",
     "country": "country_colombia"
@@ -31426,7 +31370,7 @@
   {
     "id": "co44",
     "name": "CRV Radio Vida 890 AM Bogotá",
-    "streamUrl": "https://26283.live.streamtheworld.com/VIDA_BOGOTA.mp3",
+    "streamUrl": "https://26733.live.streamtheworld.com/VIDA_BOGOTA.mp3?dist=onlineradiobox",
     "imageUrl": "https://static.mytuner.mobi/media/radios-150px/826/crv-radio-vida.3744979d.png",
     "genre": "genre_religious",
     "country": "country_colombia"
@@ -31618,17 +31562,9 @@
   {
     "id": "co75",
     "name": "Mix Radio 103.9",
-    "streamUrl": "https://17993.live.streamtheworld.com/MIX_BARRANQUILLAAAC_SC?dist=oro_web",
+    "streamUrl": "https://29319.live.streamtheworld.com/MIX_BARRANQUILLAAAC_SC?dist=emisorascolombianas.co",
     "imageUrl": "https://static.mytuner.mobi/media/tvos_radios/577/mix-1039-fm.664b9586.jpg",
     "genre": "genre_pop",
-    "country": "country_colombia"
-  },
-  {
-    "id": "co76",
-    "name": "Melodía Estéreo",
-    "streamUrl": "https://c60.letio.com/ShoutcastProxy.ashx?ids=7000",
-    "imageUrl": "https://static.mytuner.mobi/media/radios-150px/564/radio-melodia-colombia.0e9fd3a7.jpg",
-    "genre": "genre_relax",
     "country": "country_colombia"
   },
   {
@@ -31658,7 +31594,7 @@
   {
     "id": "co84",
     "name": "Radio Ipuc",
-    "streamUrl": "https://virtualtronics.net/proxy/ipuc?mp=/stream/1/",
+    "streamUrl": "https://radiohd4.streaminghd.co:8190/stream",
     "imageUrl": "https://static.mytuner.mobi/media/radios-150px/214/radio-ipuc.5cd25c6b.jpg",
     "genre": "genre_religious",
     "country": "country_colombia"
@@ -32490,7 +32426,7 @@
   {
     "id": "al21",
     "name": "Play Afro",
-    "streamUrl": "https://business.playfm.al/radio/8030/radio.mp3",
+    "streamUrl": "https://business.playfm.al:8030/playafro",
     "imageUrl": "https://zeno.fm/_ipx/_/https://images.zeno.fm/lYbl04Rwh-zbrpBBe6vd1RgRKTRBmtkTwtRPjV6FJFw/rs:fill:288:288/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvYTQ4OGM3ZmEtMjdjNC00MzAzLWIxYzktOGQzNjc4NzdmZWEzL2ltYWdlLz91PTE3MzYzMjAxOTIwMDA.webp",
     "genre": "genre_pop",
     "country": "country_albania"
@@ -32533,14 +32469,6 @@
     "streamUrl": "https://business.playfm.al:8120/balkans",
     "imageUrl": "https://zeno.fm/_ipx/_/https://images.zeno.fm/QIeYtnBpxTjYl7MfBjI3Bb9bIvvQeDAaT8YsaMXS4Ow/rs:fill:288:288/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvYTQ0YWQ3OGEtMDI2My00NTZmLWIxZWYtYTUyMjMwY2NjYzc4L2ltYWdlLz91PTE3Njk2OTQ4NDEwMDA.webp",
     "genre": "genre_folk",
-    "country": "country_albania"
-  },
-  {
-    "id": "al28",
-    "name": "Play Radio Club",
-    "streamUrl": "https://business.playfm.al:8020/radio.mp3",
-    "imageUrl": "https://zeno.fm/_ipx/_/https://images.zeno.fm/QIeYtnBpxTjYl7MfBjI3Bb9bIvvQeDAaT8YsaMXS4Ow/rs:fill:288:288/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvYTQ0YWQ3OGEtMDI2My00NTZmLWIxZWYtYTUyMjMwY2NjYzc4L2ltYWdlLz91PTE3Njk2OTQ4NDEwMDA.webp",
-    "genre": "genre_dance",
     "country": "country_albania"
   },
   {
@@ -34106,7 +34034,7 @@
   {
     "id": "az7",
     "name": "Naxcivan Radiosu",
-    "streamUrl": "http://s33.myradiostream.com:12782/;",
+    "streamUrl": "https://pstnet5.shoutcastnet.com:50314/stream",
     "imageUrl": "https://cdn.onlineradiobox.com/img/l/3/111483.v3.png",
     "genre": "genre_pop",
     "country": "country_azerbaijan"
@@ -34160,14 +34088,6 @@
     "country": "country_azerbaijan"
   },
   {
-    "id": "az19",
-    "name": "Azərbaycan Radiosu",
-    "streamUrl": "https://str.yodacdn.net/radio_respublica/tracks-a1/mono.m3u8?token=9e0b89c00b413b57a38f5c2618397fae08d9323d-06fbfa3027c5bfca89294ba638b12e12-1673186220-1673175420",
-    "imageUrl": "https://cdn.onlineradiobox.com/img/l/8/43228.v16.png",
-    "genre": "genre_pop",
-    "country": "country_azerbaijan"
-  },
-  {
     "id": "az20",
     "name": "Xəzər FM",
     "streamUrl": "https://s40.myradiostream.com:22546/listen.mp3?nocache=1780918700",
@@ -34200,25 +34120,9 @@
     "country": "country_azerbaijan"
   },
   {
-    "id": "az26",
-    "name": "Azərbaycan Radiosu 105 FM",
-    "streamUrl": "https://str.yodacdn.net/radio_respublica/index.m3u8",
-    "imageUrl": "https://cdn.onlineradiobox.com/img/l/8/43228.v16.png",
-    "genre": "genre_pop",
-    "country": "country_azerbaijan"
-  },
-  {
-    "id": "az27",
-    "name": "Radio Respublika International",
-    "streamUrl": "https://str.yodacdn.net/radio_int/index.m3u8",
-    "imageUrl": "https://zeno.fm/_ipx/_/https://images.zeno.fm/lI-VtNnIhCcrf1e8cWQZaSn98J3GGFIas0C6RlJohz0/rs:fill:256:256/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvOTFhNmE3MTMtYzJmOC00OWU2LTk4OWEtN2NmNzBlYzI2YzgwL2ltYWdlLz91PTE3MDE2OTY5NDIwMDA.webp",
-    "genre": "genre_pop",
-    "country": "country_azerbaijan"
-  },
-  {
     "id": "az28",
     "name": "ASAN Radio",
-    "streamUrl": "http://s33.myradiostream.com:12782/listen.mp3",
+    "streamUrl": "https://play.asanradio.az/",
     "imageUrl": "https://cdn.onlineradiobox.com/img/l/0/43010.v4.png",
     "genre": "genre_pop",
     "country": "country_azerbaijan"
@@ -34252,14 +34156,6 @@
     "name": "Anti Radio",
     "streamUrl": "https://stream.antiradio.net/radio/8000/web",
     "imageUrl": "https://cdn.onlineradiobox.com/img/l/1/114661.v10.png",
-    "genre": "genre_pop",
-    "country": "country_azerbaijan"
-  },
-  {
-    "id": "az36",
-    "name": "Naxçıvan Radiosu",
-    "streamUrl": "http://s33.myradiostream.com:12782/stream.nsv",
-    "imageUrl": "https://cdn.onlineradiobox.com/img/l/3/111483.v3.png",
     "genre": "genre_pop",
     "country": "country_azerbaijan"
   },
@@ -34408,22 +34304,6 @@
     "country": "country_azerbaijan"
   },
   {
-    "id": "az65",
-    "name": "Azərbaycan Beynəlxalq Radiosu",
-    "streamUrl": "https://str.yodacdn.net/radio_int/tracks-a1/mono.m3u8",
-    "imageUrl": "https://static2.mytuner.mobi/media/tvos_radios/HJDVr2mwHh.png",
-    "genre": "genre_folk",
-    "country": "country_azerbaijan"
-  },
-  {
-    "id": "az67",
-    "name": "Azerbaycan Radiosu",
-    "streamUrl": "http://str.yodacdn.net/radio_respublica/video.m3u8",
-    "imageUrl": "https://cdn.onlineradiobox.com/img/l/8/43228.v16.png",
-    "genre": "genre_pop",
-    "country": "country_azerbaijan"
-  },
-  {
     "id": "az71",
     "name": "AVTO FM 107.7",
     "streamUrl": "https://live.dinle.az/avtofm",
@@ -34436,14 +34316,6 @@
     "name": "BAKU JUKEBOX",
     "streamUrl": "http://188.227.222.68:8001/bkjbox",
     "imageUrl": "https://cdn.onlineradiobox.com/img/l/2/73282.v6.png",
-    "genre": "genre_pop",
-    "country": "country_azerbaijan"
-  },
-  {
-    "id": "az79",
-    "name": "DMR1",
-    "streamUrl": "https://streamingp.shoutcast.com/JamendoLounge?lang=*",
-    "imageUrl": "https://zeno.fm/_ipx/_/https://images.zeno.fm/lI-VtNnIhCcrf1e8cWQZaSn98J3GGFIas0C6RlJohz0/rs:fill:256:256/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvOTFhNmE3MTMtYzJmOC00OWU2LTk4OWEtN2NmNzBlYzI2YzgwL2ltYWdlLz91PTE3MDE2OTY5NDIwMDA.webp",
     "genre": "genre_pop",
     "country": "country_azerbaijan"
   },
@@ -34498,17 +34370,9 @@
   {
     "id": "ge02",
     "name": "Georgia Radio 1 (პირველი არხი)",
-    "streamUrl": "https://gpb-stream.cdn.xsg.ge/gpb-radio1/index.m3u8",
+    "streamUrl": "https://radio.cdn.xsg.ge/gpb-radio1/shoutcast",
     "imageUrl": "https://top-radio.ru/assets/image/radio/100/radio1ge.jpg",
     "genre": "genre_info",
-    "country": "country_georgia_c"
-  },
-  {
-    "id": "ge03",
-    "name": "Georgia Radio 2 (მუსიკა FM)",
-    "streamUrl": "https://gpb-stream.cdn.xsg.ge/gpb-radio2/index.m3u8",
-    "imageUrl": "https://top-radio.ru/assets/image/radio/180/radio2ge.jpg",
-    "genre": "genre_pop",
     "country": "country_georgia_c"
   },
   {
@@ -34629,14 +34493,6 @@
     "streamUrl": "http://stream.it-solutions.ge:8000/mp3-starfm",
     "imageUrl": "https://top-radio.ru/assets/image/radio/100/starfm.png",
     "genre": "genre_hits",
-    "country": "country_georgia_c"
-  },
-  {
-    "id": "ge19",
-    "name": "Radio AGFM 101.5 FM Marneuli",
-    "streamUrl": "http://nue01-edge01.itdc.ge/fm-ag-101.5/tracks-a1/mono.m3u8",
-    "imageUrl": "https://top-radio.ru/assets/image/radio/180/agfm.png",
-    "genre": "genre_pop",
     "country": "country_georgia_c"
   },
   {
@@ -34818,7 +34674,7 @@
   {
     "id": "ar01",
     "name": "Urbana Play 104.3 FM",
-    "streamUrl": "https://cdn.instream.audio/:9660/stream",
+    "streamUrl": "https://live-ar1.cdnrad.com/hls/radio-285/live.m3u8",
     "imageUrl": "https://static.mytuner.mobi/media/tvos_radios/742/urbana-play-1043-fm.dc7a029a.png",
     "genre": "genre_hits",
     "country": "country_argentina"
@@ -34834,7 +34690,7 @@
   {
     "id": "ar03",
     "name": "CNN Radio Argentina AM 950",
-    "streamUrl": "https://unlimited5-us.dps.live/cnn-ar/aac/icecast.audio",
+    "streamUrl": "https://stream.audiostreamhub.com/am950?src=web",
     "imageUrl": "https://static.mytuner.mobi/media/radios-150px/191/cnn-radio-argentina.ac6340d7.jpg",
     "genre": "genre_news",
     "country": "country_argentina"
@@ -34882,7 +34738,7 @@
   {
     "id": "ar10",
     "name": "Cadena Heat",
-    "streamUrl": "https://29326.live.streamtheworld.com/CADENAHEAT_SC",
+    "streamUrl": "https://24463.live.streamtheworld.com/CADENAHEAT_SC",
     "imageUrl": "https://static.mytuner.mobi/media/tvos_radios/931/cadena-heat.dfbd8d21.jpg",
     "genre": "genre_dance",
     "country": "country_argentina"
@@ -34897,8 +34753,8 @@
   },
   {
     "id": "ar12",
-    "name": "Radio Disney Latinoamérica",
-    "streamUrl": "https://27613.live.streamtheworld.com/DISNEY_ARG_BA_ADP/HLS/82bbebb9-7c82-4f83-a6f6-cb77146cfdae/0/playlist.m3u8",
+    "name": "Radio Disney",
+    "streamUrl": "https://24423.live.streamtheworld.com/DISNEY_ARG_BA.mp3?dist=web-radiodisney&bundle-id=com.disney.radiodisneybrazil_goo",
     "imageUrl": "https://static.mytuner.mobi/media/tvos_radios/941/radio-disney-latinoamerica.732b64f4.png",
     "genre": "genre_kids",
     "country": "country_argentina"
@@ -35002,7 +34858,7 @@
   {
     "id": "ar26",
     "name": "Delta FM 90.3",
-    "streamUrl": "https://cdn.instream.audio//:9069//stream",
+    "streamUrl": "https://live-ar1.cdnrad.com/hls/radio-1781/live.m3u8",
     "imageUrl": "https://static.mytuner.mobi/media/radios-150px/731/fm-delta-903.757389e4.jpg",
     "genre": "genre_pop",
     "country": "country_argentina"
@@ -35053,14 +34909,6 @@
     "streamUrl": "https://radios.solumedia.com/6268/stream",
     "imageUrl": "https://pontiacrock.com.ar/img/icons/icon-192x192.png",
     "genre": "genre_rock",
-    "country": "country_argentina"
-  },
-  {
-    "id": "ar35",
-    "name": "Old Monk Radio",
-    "streamUrl": "https://stream-283.surfernetwork.com/pr0zc64zdy8uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJwcjB6YzY0emR5OHV2IiwiaG9zdCI6InN0cmVhbS0yODMuc3VyZmVybmV0d29yay5jb20iLCJydHRsIjo1LCJqdGkiOiI4WE5BeWRTelNIMlZyYnA1S1otX3h3IiwiaWF0IjoxNzgyOTc2MDUxLCJleHAiOjE3ODI5NzYxMTF9.xI1Xy93fBg8cg-U3-L-ndGouddqz4u4IWDPArPnuIvc",
-    "imageUrl": "https://static.mytuner.mobi/media/tvos_radios/dvtvEcVYCB.png",
-    "genre": "genre_jazz",
     "country": "country_argentina"
   },
   {
@@ -35194,7 +35042,7 @@
   {
     "id": "ar54",
     "name": "FM Universidad 98.7 – Misiones",
-    "streamUrl": "https://fm.unam.edu.ar/fm",
+    "streamUrl": "http://fm.unam.edu.ar:8000/fm",
     "imageUrl": "https://img.radios.com.br/radio/lg/radio21322_1760121077.jpg",
     "genre": "genre_info",
     "country": "country_argentina"
@@ -35202,7 +35050,7 @@
   {
     "id": "ar55",
     "name": "Radio Cadena Sol 106.5 FM",
-    "streamUrl": "https://genexservicios.com:8294/stream/;",
+    "streamUrl": "http://genexservicios.com:8294/stream/;",
     "imageUrl": "https://static-media.streema.com/media/cache/b8/70/b870e4f5e1e2edeb8006c4dc5af4ddc3.jpg",
     "genre": "genre_pop",
     "country": "country_argentina"
@@ -35250,7 +35098,7 @@
   {
     "id": "ar62",
     "name": "Radio María Joven",
-    "streamUrl": "https://01.solumedia.com.ar:8114/stream",
+    "streamUrl": "https://dreamsiteradiocp2.com/proxy/rmargentina2?mp=/stream",
     "imageUrl": "https://static.mytuner.mobi/media/radios-150px/E4WgvqVy43.png",
     "genre": "genre_religious",
     "country": "country_argentina"
@@ -35378,7 +35226,7 @@
   {
     "id": "ar85",
     "name": "Radio Orión",
-    "streamUrl": "http://01.solumedia.com.ar:7834/stream?icy=http",
+    "streamUrl": "https://server4.hostradios.com/9624/stream",
     "imageUrl": "https://static.mytuner.mobi/media/radios-150px/474/radio-orion-fm.46073231.jpg",
     "genre": "genre_pop",
     "country": "country_argentina"
@@ -35458,7 +35306,7 @@
   {
     "id": "ar99",
     "name": "Evolution FM 101.9",
-    "streamUrl": "https://radios.solumedia.com:6140/stream",
+    "streamUrl": "https://azura1.veemesoft.com.ar:8110/radio.mp3",
     "imageUrl": "https://img.radios.com.br/radio/lg/radio20900_1700775819.jpg",
     "genre": "genre_pop",
     "country": "country_argentina"
@@ -35489,8 +35337,8 @@
   },
   {
     "id": "ar103",
-    "name": "Diamante FM 95.7",
-    "streamUrl": "https://proxy01.servidorenlinea.net/streaming1/8014/",
+    "name": "Diamante FM",
+    "streamUrl": "http://radiolatina.live:8058/stream",
     "imageUrl": "https://static.mytuner.mobi/media/radios-150px/jckz7j8prbtw.jpg",
     "genre": "genre_pop",
     "country": "country_argentina"
@@ -35578,7 +35426,7 @@
   {
     "id": "ar117",
     "name": "FM Arroyos 103.3",
-    "streamUrl": "https://stream.radioservice.org:7014/stream",
+    "streamUrl": "https://stream.radioservice.org:7006/stream",
     "imageUrl": "https://img.radios.com.br/radio/lg/radio17864_1554925923.jpg",
     "genre": "genre_pop",
     "country": "country_argentina"
@@ -35666,7 +35514,7 @@
   {
     "id": "ar128",
     "name": "Radio Blu Argentina",
-    "streamUrl": "https://icecasthd.net/proxy/blufm/stream",
+    "streamUrl": "https://streaming7.locucionar.com:26110/stream",
     "imageUrl": "https://static.mytuner.mobi/media/tvos_radios/040/blu-969.b4dd9ce4.png",
     "genre": "genre_pop",
     "country": "country_argentina"
