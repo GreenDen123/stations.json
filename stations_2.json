@@ -870,5 +870,101 @@
     "imageUrl": "https://zeno.fm/_ipx/_/https://images.zeno.fm/lI-VtNnIhCcrf1e8cWQZaSn98J3GGFIas0C6RlJohz0/rs:fill:256:256/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvOTFhNmE3MTMtYzJmOC00OWU2LTk4OWEtN2NmNzBlYzI2YzgwL2ltYWdlLz91PTE3MDE2OTY5NDIwMDA.webp",
     "genre": "genre_pop",
     "country": "country_kenya"
+  },
+  {
+    "id": "sv1",
+    "name": "100.7 Stereo",
+    "streamUrl": "https://stream20.usastreams.com/8138/server",
+    "imageUrl": "https://static2.mytuner.mobi/media/tvos_radios/gjEvJMNMmd.png",
+    "genre": "genre_pop",
+    "country": "country_el_salvador"
+  },
+  {
+    "id": "sv2",
+    "name": "72.9 Radio Mix Live",
+    "streamUrl": "https://stream-285.surfernetwork.com/pncabpmh6gruv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJwbmNhYnBtaDZncnV2IiwiaG9zdCI6InN0cmVhbS0yODUuc3VyZmVybmV0d29yay5jb20iLCJydHRsIjo1LCJqdGkiOiI1aUJteGk0d1JnQ2RtbkU0QTBjX1lBIiwiaWF0IjoxNzk3MjU0MTY5LCJleHAiOjE3OTcyNTQyMjl9.h5rei-ZgVMQEILxy-gg-DJee1HxSOey5DWAOwiH-TL4",
+    "imageUrl": "https://radiomixer.net/crops/2c7b57/160x160/1/0/2022/06/10/m7qYjHrbeoQ7z1HG8gHlKG1XGqQFp5IrN3xXj89M.jpg.avif",
+    "genre": "genre_hits",
+    "country": "country_el_salvador"
+  },
+  {
+    "id": "sv3",
+    "name": "Abba 900 AM",
+    "streamUrl": "http://radio.playerfullhd.com/8118/stream",
+    "imageUrl": "https://static2.mytuner.mobi/media/tvos_radios/066/radio-abba.95663104.jpg",
+    "genre": "genre_pop",
+    "country": "country_el_salvador"
+  },
+  {
+    "id": "sv8",
+    "name": "Radio Sonora 104.5 FM",
+    "streamUrl": "http://190.5.147.67:8000/radiosonora",
+    "imageUrl": "https://static2.mytuner.mobi/media/tvos_radios/845/radio-sonora-1045-fm.4f862363.png",
+    "genre": "genre_pop",
+    "country": "country_el_salvador"
+  },
+  {
+    "id": "sv10",
+    "name": "Radio Casera SV",
+    "streamUrl": "https://whmsonic.playerfullhd.com:7029/stream",
+    "imageUrl": "https://cdn-profiles.tunein.com/s330448/images/logod.jpg?t=638692017840000000",
+    "genre": "genre_pop",
+    "country": "country_el_salvador"
+  },
+  {
+    "id": "sv13",
+    "name": "Radio Nueva Jerusalén",
+    "streamUrl": "http://centova.playerfullhd.com:8000/elfinviene",
+    "imageUrl": "https://static2.mytuner.mobi/media/tvos_radios/647/radio-nueva-jerusalen-895-fm.e9efd62a.jpg",
+    "genre": "genre_religious",
+    "country": "country_el_salvador"
+  },
+  {
+    "id": "sv14",
+    "name": "Radio Revelación 98.1 FM",
+    "streamUrl": "https://radiogetsemani.net:8131/stream",
+    "imageUrl": "https://cdn.onlineradiobox.com/img/l/4/73744.v5.png",
+    "genre": "genre_religious",
+    "country": "country_el_salvador"
+  },
+  {
+    "id": "sv15",
+    "name": "Radio Rumba Latina",
+    "streamUrl": "https://c11.radioboss.fm:8303/stream",
+    "imageUrl": "https://static2.mytuner.mobi/media/tvos_radios/FeE5LNusV4.png",
+    "genre": "genre_pop",
+    "country": "country_el_salvador"
+  },
+  {
+    "id": "sv16",
+    "name": "Filipenses Radio El Salvador",
+    "streamUrl": "https://stream-175.surfernetwork.com/4d8tqkhwe5zuv",
+    "imageUrl": "https://static2.mytuner.mobi/media/tvos_radios/8pt46S9FGu.png",
+    "genre": "genre_religious",
+    "country": "country_el_salvador"
+  },
+  {
+    "id": "sv17",
+    "name": "Radio Tiempo 900 AM",
+    "streamUrl": "https://usa13.fastcast4u.com/proxy/tiempo?mp=/1&t=1797255645875",
+    "imageUrl": "https://www.radiotiempoelsalvador.com/img/logo-circulo.png",
+    "genre": "genre_pop",
+    "country": "country_el_salvador"
+  },
+  {
+    "id": "sv19",
+    "name": "Restauración 100.5 FM",
+    "streamUrl": "https://ssl.rockhost.com/proxy/restauracion?mp=/mp3_128",
+    "imageUrl": "https://static2.mytuner.mobi/media/tvos_radios/wPvC7sWrMU.jpg",
+    "genre": "genre_religious",
+    "country": "country_el_salvador"
+  },
+  {
+    "id": "sv22",
+    "name": "Radio Progreso",
+    "streamUrl": "https://www.streamingcp.com:2000/stream/radioprogreso/;",
+    "imageUrl": "https://static2.mytuner.mobi/media/tvos_radios/UAsp2ryPVG.png",
+    "genre": "genre_pop",
+    "country": "country_el_salvador"
   }
 ]
