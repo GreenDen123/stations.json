@@ -3048,14 +3048,6 @@
     "country": "country_malawi"
   },
   {
-    "id": "mw83",
-    "name": "UWALA RADIO",
-    "streamUrl": "https://servidor22.brlogic.com:7078/live",
-    "imageUrl": "https://cdn.onlineradiobox.com/img/l/5/118585.v8.png",
-    "genre": "genre_pop",
-    "country": "country_malawi"
-  },
-  {
     "id": "mw87",
     "name": "ZBS Zodiak FM",
     "streamUrl": "https://ice31.securenetsystems.net/0079",
