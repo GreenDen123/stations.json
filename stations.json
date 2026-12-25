@@ -112,6 +112,14 @@
     "country": "country_usa"
   },
   {
+    "id": "ru132",
+    "name": "Bora FM",
+    "streamUrl": "https://myradio24.org/bora",
+    "imageUrl": "https://raw.githubusercontent.com/GreenDen123/stations.json/refs/heads/main/images-europe/bora-fm.ru.jpg",
+    "genre": "genre_pop",
+    "country": "country_russia"
+  },
+  {
     "id": "ru2",
     "name": "Русское Радио",
     "streamUrl": "https://rusradio.hostingradio.ru/rusradio128.mp3",
@@ -2096,6 +2104,14 @@
     "country": "country_france"
   },
   {
+    "id": "md63",
+    "name": "CITY FM",
+    "streamUrl": "https://live.cityfm.md:8001/cityfm",
+    "imageUrl": "https://raw.githubusercontent.com/GreenDen123/stations.json/refs/heads/main/images-europe/CITY-FM-logo.jpg",
+    "genre": "genre_pop",
+    "country": "country_moldova"
+  }, 
+  {
     "id": "md1",
     "name": "Love Radio",
     "streamUrl": "https://stream.mmgmoldova.md:8443/lovefm",
@@ -2163,7 +2179,7 @@
     "id": "md11",
     "name": "MUZ FM",
     "streamUrl": "https://live.muzfm.md/muzfm",
-    "imageUrl": "https://topradio.me/assets/image/radio/180/muz-fm-md.webp",
+    "imageUrl": "https://github.com/GreenDen123/stations.json/blob/main/images-europe/MUZ-FM-logo.jpg?raw=true",
     "genre": "genre_pop",
     "country": "country_moldova"
   },
