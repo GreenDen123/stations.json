@@ -17912,6 +17912,14 @@
     "country": "country_mexico"
   },
   {
+    "id": "mex293",
+    "name": "Zero Miedo Radio",
+    "streamUrl": "https://radio.zeromiedoradio.com/listen/radio_zero_miedo/radio.mp3",
+    "imageUrl": "https://zeromiedoradio.com/images/logos/logo_v4.png",
+    "genre": "genre_pop",
+    "country": "country_mexico"
+  },
+  {
     "id": "mex1",
     "name": "Los 40",
     "streamUrl": "https://18363.live.streamtheworld.com/LOS40_MEXICOAAC.aac?dist=onlineradiobox",
